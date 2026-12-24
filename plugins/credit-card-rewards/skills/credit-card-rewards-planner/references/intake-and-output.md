@@ -8,7 +8,9 @@ Core inputs:
 
 - Country and state, if relevant.
 - Credit score band, not exact score, if the user is comfortable sharing.
-- Current cards, approval dates, annual fees, and whether each card is personal or business.
+- Current cards by exact product name, application and approval dates, annual fees, and whether each card is personal or business.
+- Point balances by program.
+- Free night certificates, companion passes, and similar awards, with any value limit and expiry date.
 - New personal cards opened in the last 24 months.
 - Monthly spend by category: dining, groceries, gas/EV, airfare, hotels, transit/rideshare, online shopping, rent, utilities, drugstores, office supply, and other.
 - Travel goals: cash back, flexible points, airline miles, hotel points, lounge access, free checked bags, elite status help, companion pass, or trip target.
@@ -60,6 +62,14 @@ For a card search:
 3. Explain the top 1-3 choices in plain language.
 4. Include a "do not apply yet" section when timing, eligibility, or 5/24 makes a card risky.
 5. End with exact next actions.
+
+For an Existing Wallet question ("which of my current cards should I use for this purchase or redemption"):
+
+1. Name the card or points to use, and why, in one or two sentences.
+2. Give the runner-up and what would make it the better choice.
+3. Show the math: earn rate or transfer ratio for the user's exact card, value assumption, and any credit or certificate used.
+4. List what to confirm before paying or transferring, such as enrollment, caps, certificate expiry, and award space. Warn that point transfers usually cannot be reversed.
+5. Include source links and the last checked date. Do not suggest new cards unless the user asks.
 
 For a journey plan:
 
