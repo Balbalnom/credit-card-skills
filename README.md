@@ -197,6 +197,8 @@ Use $card-linked-discount-finder to list brands where my current credit cards ma
 │       └── marketplace.json
 ├── .claude-plugin/
 │   └── marketplace.json
+├── docs/
+│   └── refresh-check.md
 ├── plugins/
 │   ├── credit-card-rewards/
 │   │   ├── .codex-plugin/
@@ -218,3 +220,5 @@ Use $card-linked-discount-finder to list brands where my current credit cards ma
 │               └── references/
 └── README.md
 ```
+
+`docs/refresh-check.md` has the instructions for a scheduled Claude agent that re-checks the dated rules every 3 months and opens a pull request.
