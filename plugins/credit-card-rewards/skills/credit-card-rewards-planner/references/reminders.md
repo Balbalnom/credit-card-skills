@@ -10,8 +10,9 @@ Build a table with:
 - Benefit or deadline.
 - Amount or value.
 - Frequency.
-- Reset date or statement-cycle dependency.
-- Enrollment requirement.
+- Reset basis: calendar-year, cardmember-anniversary, or statement-cycle.
+- Current period end date.
+- Enrollment requirement and activate-by date.
 - Redemption method.
 - Reminder date.
 - Owner.
@@ -19,28 +20,52 @@ Build a table with:
 
 Common reminders:
 
-- Monthly dining, rideshare, streaming, airline, hotel, or shopping credits.
+- Monthly, quarterly, or semiannual dining, rideshare, streaming, airline, hotel, or shopping credits.
 - Quarterly category activation.
 - Annual travel credit.
 - Annual free night, companion certificate, or checked-bag perk.
 - Lounge guest policy changes.
 - Minimum-spend deadline for welcome bonus.
 - Annual fee posting and retention-call window.
+- Announced annual-fee or benefit change.
 - Downgrade or cancel decision date.
 - 0% APR payoff checkpoints.
+
+## Credit Reset Types
+
+Record how often a credit renews (`Frequency`) separately from what starts its clock (`Reset basis`). Two annual credits can lapse on different dates. Confirm both in the current benefit terms, using the sourcing rules in `references/research.md`. Do not infer them from another card or from last year's terms.
+
+| Reset basis | Wording to look for in the terms | Date to get from the user | Period ends |
+| --- | --- | --- | --- |
+| Calendar-year | "per calendar year", "each calendar month", "January through June" | None | December 31, or the last day of the calendar month, quarter, or half |
+| Cardmember-anniversary | "each anniversary year", "cardmember year", "after account anniversary" | Account opening or renewal date, and how the terms define the year | The day before the next anniversary year starts |
+| Statement-cycle | "per billing cycle", "per statement period" | Statement closing date | The statement closing date, which may shift between months |
+
+If the terms do not state the basis, ask the user to check the benefit tracker in their issuer account or call the issuer. Mark the basis as unconfirmed until then.
+
+Scheduling rules:
+
+- Treat monthly, quarterly, and semiannual credits as separate allotments. Assume an unused amount lapses at the end of its period unless the terms say it rolls over.
+- For calendar-year credits, add one year-end sweep in early December that lists every unused balance lapsing December 31, including the final month, quarter, or half of split credits.
+- Check whether the terms count the purchase date, the posting date, or the date a trip or stay is completed. If posting or completion counts, move the reminder earlier.
+- For perks that need one-time enrollment, create a single reminder to enroll now, before any qualifying purchase. Start the recurring reminders once the user confirms enrollment.
+- For perks with an activate-by date, create reminders 14 and 3 days before it. Track the date the activated benefit ends separately, along with any subscription that will then renew at full price.
 
 ## Calendar Design
 
 Prefer calendar reminders for most users:
 
-- Create one monthly recurring reminder for each use-it-or-lose-it credit.
+- Create one recurring reminder for each use-it-or-lose-it credit, matching its frequency and reset basis: about 7 days before a monthly period ends, or 30 days before a quarterly, semiannual, or annual period ends.
 - Create one deadline reminder 30, 14, and 3 days before a welcome-bonus minimum-spend deadline.
 - Create one annual-fee review reminder 30 days before the expected annual-fee anniversary.
+- When an issuer announces a fee or benefit change, record the effective date for existing cardmembers and the date the new fee first posts to this user's account. Create a keep, downgrade, or cancel review 60 days before that posting date, or right away if it is closer. This replaces the 30-day annual-fee review for that year. If a benefit ends or shrinks sooner, add a reminder to use it before that date.
 - Include the card name, benefit, amount, and action in the event title.
 
-Example event title:
+Example event titles:
 
 `Use Amex Gold dining credit - $10 before month end`
+
+`Review [card] before new annual fee posts on [date] - keep, downgrade, or cancel`
 
 ## Cron Design
 
@@ -58,7 +83,8 @@ For email, recommend a script that sends through an authenticated provider or lo
 
 Monthly email should include:
 
-- Benefits expiring this month.
+- Benefits expiring this month, including quarterly, semiannual, and annual credits.
+- Enrollments or activate-by dates still open.
 - Credits already used, if the user tracks them.
 - Minimum-spend progress and deadline.
 - Annual fees posting in the next 60 days.
