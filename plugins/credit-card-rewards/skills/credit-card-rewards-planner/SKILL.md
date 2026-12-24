@@ -6,8 +6,10 @@ description: >
   cardholder benefits; build credit-card application sequencing plans, including
   Chase 5/24-aware paths and benefit reminder workflows. Use when the user wants to
   research current card offers, match cards to their spend and travel needs,
-  optimize a credit-card rewards journey, or design monthly reminders for card
-  benefits, credits, annual fees, and bonus deadlines.
+  choose among cards or points they already have for a purchase or trip,
+  transfer or redeem points, miles, or free night certificates, optimize a
+  credit-card rewards journey, or design monthly reminders for card benefits,
+  credits, annual fees, and bonus deadlines.
 ---
 
 # Credit Card Rewards Planner

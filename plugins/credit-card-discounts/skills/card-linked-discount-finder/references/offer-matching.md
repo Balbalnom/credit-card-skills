@@ -35,18 +35,19 @@ The terms of the specific offer override this table. Recheck the source before r
 Check whether each layer can stack:
 
 1. Start from merchant sale price.
-2. Add merchant coupon or loyalty promo if allowed.
-3. Activate issuer card-linked offer before purchase.
-4. Choose one click-through path:
-   - If the issuer offer requires its own link (Capital One Offers online, BankAmeriDeals Shop Now and Must Use Link deals), compare its payout with the best portal rate and use only the better one.
-   - Otherwise, click through a shopping portal last, if its terms allow the coupon and the card-linked offer.
+2. Activate issuer card-linked offers that do not need their own link.
+3. Choose one click-through path and click it before adding items to the cart:
+   - If the issuer offer requires its own link (Capital One Offers online, BankAmeriDeals Shop Now and Must Use Link deals), compare its payout with the best portal rate and use only the better one. Another coupon can void a Capital One online offer, so unless its terms allow both, compare the coupon with the offer before clicking and use only the better one.
+   - Otherwise, click through a shopping portal, if its terms allow the card-linked offer.
+4. Finish in the same tab. At checkout, apply only the coupon codes and loyalty promos that the merchant and the chosen portal or offer allow.
 5. Pay with the eligible enrolled card.
 6. Avoid digital wallets if terms require direct card payment.
 7. Keep receipts and screenshots of activated terms when appropriate.
 
 Flag conflicts:
 
-- Issuer offer and shopping portal both need the last click.
+- Issuer offer and shopping portal both need their own click-through.
+- Coupon could void a Capital One online offer.
 - Portal's store terms exclude card-linked offers.
 - Portal disallows coupon codes not listed on portal.
 - Issuer offer excludes gift cards.
