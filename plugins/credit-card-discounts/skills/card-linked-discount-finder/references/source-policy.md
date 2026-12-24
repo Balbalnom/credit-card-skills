@@ -6,9 +6,9 @@ Discounts are volatile and many are targeted. Browse or otherwise verify current
 
 Prefer:
 
-1. Issuer offer pages and official issuer help pages.
+1. Issuer offer pages, official issuer help pages, and program terms pages. The Program Mechanics table in `offer-matching.md` links the ones already checked.
 2. Merchant or brand promotion pages and terms.
-3. Official shopping portals and portal terms.
+3. Official shopping portals and their help and terms pages.
 4. Official loyalty program pages.
 5. Reputable portal comparison tools for discovery, then verify with the portal.
 6. Community datapoints only when clearly labeled as anecdotal.
@@ -47,6 +47,8 @@ For each offer:
 - Payment method restrictions.
 - Exclusions.
 - Stackability terms.
+- Posting window: how long the credit takes, and whether it counts from purchase, posting, or offer end.
+- Voiding conditions: returns, unlisted coupon codes, other portals, wallets, or anything else that cancels the credit.
 
 ## Privacy
 
