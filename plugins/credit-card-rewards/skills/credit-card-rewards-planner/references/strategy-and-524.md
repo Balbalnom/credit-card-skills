@@ -1,22 +1,29 @@
 # Strategy And Chase 5/24
 
+Read `issuer-rules.md` for bonus eligibility and velocity rules by issuer, with sources and dates. This file covers how to sequence applications around them.
+
 ## Chase 5/24 Basics
 
-Chase is widely reported to deny many applicants for certain cards when they have opened 5 or more personal credit cards across all issuers in the past 24 months. Treat this as an issuer rule of thumb, not a guaranteed official rule.
+Chase is widely reported to deny most applicants who have opened 5 or more credit cards across all issuers in the past 24 months. This applies to nearly all Chase cards, including business and co-branded cards. Chase does not publish the rule, and some applicants over the limit are approved. Plan as if it applies, but do not present it as official or certain.
 
 Count:
 
-- Personal credit cards opened in the last 24 months.
-- Authorized-user cards may appear and can affect review; note uncertainty.
-- Some business cards do not report to personal credit reports after approval, but inquiries and issuer behavior vary.
+- Personal credit cards from any issuer opened in the last 24 months, including cards since closed.
+- Authorized-user accounts that appear on the user's personal credit report. Reconsideration sometimes excludes them, but do not rely on it.
+- Business cards that report to personal credit, such as Discover and TD Bank. Sources disagree on some Capital One business cards; see `issuer-rules.md`.
 
-Do not count without verification:
+Do not count:
 
-- Closed cards outside the 24-month opening window.
-- Most loans.
-- Most business cards that do not report to personal credit bureaus.
+- Cards opened outside the 24-month window.
+- Loans and mortgages.
+- Denied applications.
+- Business cards that do not appear on the personal credit report. A Chase business card usually does not add to the count, but approval for one is still subject to 5/24.
 
-Use exact dates. A card opened on June 15, 2024 generally remains within a 24-month lookback until around June 15, 2026; advise the user to verify report dates.
+A product change can count as a new account if it involves a hard pull or a new account number, so ask the issuer first.
+
+Use exact dates from the credit report. Sources advise waiting until the first day of the month after a card reaches 24 months. For example, treat a card opened on June 15, 2025 as counting until July 1, 2027.
+
+5/24 statements last checked 2026-12-23 against the 5/24 sources in `issuer-rules.md`.
 
 ## Journey Planning Principles
 
@@ -27,6 +34,15 @@ Sequence cards by opportunity cost:
 3. Business cards that do not report to personal credit when the user is eligible and comfortable.
 4. Ecosystem anchors before niche cards, unless a trip target makes the niche card urgent.
 5. Keeper cards before churn-only cards for users who want low maintenance.
+
+Then check the plan against the other issuers' rules:
+
+- Count new accounts against every issuer the user wants, not only Chase. Barclays 6/24 is widely reported but enforced inconsistently. Bank of America 3/12 and U.S. Bank 5/12 are anecdotal. Keep Chase cards first under 5/24, unless a Bank of America card matters more to the user. In that case, consider applying for it before new accounts reach the reported 3/12 limit.
+- Space applications by each issuer's velocity rule. Amex, Citi, Capital One, Bank of America and Wells Fargo each have their own.
+- Move up a card family, not down. With Amex, consider Gold before Platinum. With Capital One, consider VentureOne or Venture before Venture X. The higher card can block the bonus on the lower one.
+- Time one-shot bonuses with care. Amex cards, Citi Strata cards, Chase Sapphire and Ink cards, and Bilt may give a bonus only once. Bilt gives one across all its cards, so choose the tier first.
+- Record the date opened, date closed and date the bonus posted for each card. Issuers start their clocks at different events.
+- Check eligibility before any product change. Holding a card can end eligibility for its bonus at Amex and on Citi Strata cards, even if the user never earned that bonus.
 
 Avoid:
 
