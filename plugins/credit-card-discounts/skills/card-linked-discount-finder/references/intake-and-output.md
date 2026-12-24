@@ -43,6 +43,8 @@ Use columns relevant to the request:
 - Channel: online, app, in-store, portal, wallet.
 - Expiration.
 - Stackability.
+- Expected posting window.
+- What voids the offer.
 - Source.
 - Last checked.
 
