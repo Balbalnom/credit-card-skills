@@ -38,11 +38,11 @@ Sequence cards by opportunity cost:
 Then check the plan against the other issuers' rules:
 
 - Count new accounts against every issuer the user wants, not only Chase. Barclays 6/24 is widely reported but enforced inconsistently. Bank of America 3/12 and U.S. Bank 5/12 are anecdotal. Keep Chase cards first under 5/24, unless a Bank of America card matters more to the user. In that case, consider applying for it before new accounts reach the reported 3/12 limit.
-- Space applications by each issuer's velocity rule. Amex, Citi, Capital One, Bank of America and Wells Fargo each have their own.
+- Space applications by each issuer's velocity rule. Chase, Amex, Citi, Capital One, Bank of America, Barclays and Wells Fargo each have their own.
 - Move up a card family, not down. With Amex, consider Gold before Platinum. With Capital One, consider VentureOne or Venture before Venture X. The higher card can block the bonus on the lower one.
 - Time one-shot bonuses with care. Amex cards, Citi Strata cards, Chase Sapphire and Ink cards, and Bilt may give a bonus only once. Bilt gives one across all its cards, so choose the tier first.
 - Record the date opened, date closed and date the bonus posted for each card. Issuers start their clocks at different events.
-- Check eligibility before any product change. Holding a card can end eligibility for its bonus at Amex and on Citi Strata cards, even if the user never earned that bonus.
+- Check eligibility before any product change. Holding or opening a card can block its bonus, even if the user never earned that bonus. `issuer-rules.md` lists such tests for Chase, Amex, Citi Strata cards, Bank of America, some Barclays cards, Wells Fargo, U.S. Bank Cash+ and Bilt. On Citi cards with the 48-month clause, converting a card that earned a bonus in the last 48 months also blocks the new card's bonus.
 
 Avoid:
 
