@@ -8,10 +8,12 @@ Core inputs:
 
 - Country and state, if relevant.
 - Credit score band, not exact score, if the user is comfortable sharing.
-- Current cards by exact product name, application and approval dates, annual fees, and whether each card is personal or business.
+- Current cards by exact product name, application and approval dates, annual fees, date any welcome bonus posted, and whether each card is personal or business.
+- Previously held cards by exact product name, with dates opened, closed, and any welcome bonus posted.
 - Point balances by program.
 - Free night certificates, companion passes, and similar awards, with any value limit and expiry date.
 - New personal cards opened in the last 24 months.
+- Authorized-user accounts on the user's personal credit report, with dates opened. They count toward 5/24.
 - Monthly spend by category: dining, groceries, gas/EV, airfare, hotels, transit/rideshare, online shopping, rent, utilities, drugstores, office supply, and other.
 - Travel goals: cash back, flexible points, airline miles, hotel points, lounge access, free checked bags, elite status help, companion pass, or trip target.
 - Home airport and preferred airlines/hotels.
